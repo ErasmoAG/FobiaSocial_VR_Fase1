@@ -1,0 +1,37 @@
+# Carpetas y cachés estándar de Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+.utmp/
+
+# Compilaciones de Meta Quest (Android) e IL2CPP (Específicos de tu proyecto)
+*.apk
+*_BackUpThisFolder_ButDontShipItWith*/
+*_BurstDebugInformation*/
+
+# Archivos autogenerados de Visual Studio / IDEs
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.consulo/
+.vsconfig
+*.private
+*.private.meta
+sysinfo.txt
